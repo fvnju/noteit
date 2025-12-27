@@ -8,7 +8,7 @@ interface LayoutContext {
 }
 
 export function HomePage() {
-  const { notes, createNote } = useOutletContext<LayoutContext>();
+  const { createNote } = useOutletContext<LayoutContext>();
 
   return <EmptyState onCreateNote={createNote} />;
 }
